@@ -1,0 +1,20 @@
+# Variables de entorno y secretos
+.env
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Caché de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Datos locales generados durante pruebas personales (opcional)
+data/store.json
+
+# Archivos del sistema / IDE
+.vscode/
+.DS_Store
+Thumbs.db
