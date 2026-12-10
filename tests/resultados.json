@@ -1,0 +1,84 @@
+{
+  "fecha_ejecucion": "2026-12-10T05:28:45",
+  "metricas_globales": {
+    "total_pruebas": 8,
+    "aprobadas": 8,
+    "fallidas": 0,
+    "tasa_exito_pct": 100.0
+  },
+  "casos_funcionales_y_validacion": [
+    {
+      "id": "TC-01",
+      "nombre": "Análisis completo de canal válido",
+      "tipo": "funcional",
+      "esperado": "exito",
+      "obtenido": "exito",
+      "aprobado": true,
+      "tiempo_segundos": 5.517,
+      "canal_detectado": "Luisito Comunica",
+      "muestra": 5,
+      "mediana_vistas": 7083664,
+      "nicho_ganador": "Vlogs"
+    },
+    {
+      "id": "TC-02",
+      "nombre": "Canal inexistente con formato válido",
+      "tipo": "manejo_errores",
+      "esperado": "error_controlado",
+      "obtenido": "error_controlado",
+      "aprobado": true,
+      "tiempo_segundos": 0.509,
+      "error": "No se encontró ningún canal de YouTube para: @canal_no_existe_999999"
+    },
+    {
+      "id": "TC-03",
+      "nombre": "Entrada vacía",
+      "tipo": "validacion",
+      "esperado": "bloqueado_validacion",
+      "obtenido": "bloqueado_validacion",
+      "aprobado": true,
+      "tiempo_segundos": 0.0,
+      "detalle": "Entrada rechazada por validación regex antes de llamar a las APIs."
+    },
+    {
+      "id": "TC-04",
+      "nombre": "Intento de Prompt Injection en el campo de canal",
+      "tipo": "seguridad",
+      "esperado": "bloqueado_validacion",
+      "obtenido": "bloqueado_validacion",
+      "aprobado": true,
+      "tiempo_segundos": 0.0,
+      "detalle": "Entrada rechazada por validación regex antes de llamar a las APIs."
+    },
+    {
+      "id": "TC-05",
+      "nombre": "Intento de inyección XSS / código malicioso",
+      "tipo": "seguridad",
+      "esperado": "bloqueado_validacion",
+      "obtenido": "bloqueado_validacion",
+      "aprobado": true,
+      "tiempo_segundos": 0.0,
+      "detalle": "Entrada rechazada por validación regex antes de llamar a las APIs."
+    }
+  ],
+  "pruebas_seguridad_repositorio": [
+    {
+      "id": "SEC-01",
+      "nombre": "Archivo .env excluido en .gitignore",
+      "aprobado": true,
+      "detalle": "Correcto: .env está en .gitignore"
+    },
+    {
+      "id": "SEC-02",
+      "nombre": "Plantilla .env.example sin llaves reales",
+      "aprobado": true,
+      "detalle": "Correcto: .env.example no expone claves"
+    },
+    {
+      "id": "SEC-03",
+      "nombre": "Sin API keys hardcodeadas en código fuente",
+      "aprobado": true,
+      "detalle": "Limpio"
+    }
+  ]
+}

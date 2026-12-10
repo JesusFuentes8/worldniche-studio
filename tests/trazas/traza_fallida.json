@@ -1,0 +1,17 @@
+{
+  "caso_id": "TC-02",
+  "fecha_ejecucion": "2026-12-10T05:28:45",
+  "estado": "fallida_controlada",
+  "entrada": {
+    "canal": "@canal_no_existe_999999",
+    "max_videos": 5
+  },
+  "tiempo_total_segundos": 0.509,
+  "pasos_agentes": [
+    {
+      "timestamp": "2026-12-10T05:28:45",
+      "evento": "1/3 Recolectando videos y métricas desde YouTube..."
+    }
+  ],
+  "error_capturado": "No se encontró ningún canal de YouTube para: @canal_no_existe_999999"
+}

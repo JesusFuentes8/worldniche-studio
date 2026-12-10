@@ -83,7 +83,7 @@ def generar_estrategia_canal(canal_info: dict, videos: list[dict]) -> dict:
     """
 
     response = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash-lite",
         contents=prompt,
         config=types.GenerateContentConfig(
             response_mime_type="application/json",

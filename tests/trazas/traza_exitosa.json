@@ -1,0 +1,48 @@
+{
+  "caso_id": "TC-01",
+  "fecha_ejecucion": "2026-12-10T05:28:45",
+  "estado": "exitosa",
+  "entrada": {
+    "canal": "https://www.youtube.com/@luisitocomunica",
+    "max_videos": 5
+  },
+  "tiempo_total_segundos": 5.517,
+  "pasos_agentes": [
+    {
+      "timestamp": "2026-12-10T05:28:39",
+      "evento": "1/3 Recolectando videos y métricas desde YouTube..."
+    },
+    {
+      "timestamp": "2026-12-10T05:28:40",
+      "evento": "2/3 Clasificando 5 videos por nicho con Gemini..."
+    },
+    {
+      "timestamp": "2026-12-10T05:28:42",
+      "evento": "3/3 Calculando mediana, consistencia y generando reporte estratégico..."
+    }
+  ],
+  "salida_resumen": {
+    "canal": "Luisito Comunica",
+    "muestra": 5,
+    "mediana_vistas": 7083664,
+    "interaccion_promedio": 1.01,
+    "nicho_ganador": "Vlogs",
+    "resumen_nichos": [
+      {
+        "nicho": "Vlogs",
+        "videos": 2,
+        "mediana_vistas": 7746518,
+        "consistencia_pct": 50.0,
+        "interaccion_promedio": 0.82
+      },
+      {
+        "nicho": "Gastronomía",
+        "videos": 3,
+        "mediana_vistas": 7083664,
+        "consistencia_pct": 66.7,
+        "interaccion_promedio": 1.13
+      }
+    ],
+    "diagnostico": "El canal está liderado por el nicho de Vlogs, el cual registra la mediana de vistas más alta (7,746,518) superando el promedio general. Aunque la Gastronomía tiene mayor consistencia, los vlogs de viajes y experiencias cotidianas generan un mayor impacto en el volumen total de reproducciones."
+  }
+}
