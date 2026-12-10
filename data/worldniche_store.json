@@ -1,6 +1,24 @@
 {
   "historial_analisis": [
     {
+      "id": "6f5e13a8",
+      "fecha": "2026-12-10 06:15",
+      "canal": "Beth Cast",
+      "muestra": 15,
+      "mediana_vistas": 1304919,
+      "nicho_ganador": "Vlogs",
+      "diagnostico": "El canal 'Beth Cast' está liderado claramente por el nicho de Vlogs, el cual alcanza la mediana más alta con 1,507,650 vistas y una consistencia perfecta del 100%, consolidándose como el formato principal de atracción y retención de audiencia.",
+      "recomendaciones": [
+        "Priorizar la producción de contenido de Vlogs, dado que demuestra un rendimiento superior y una consistencia del 100% en la muestra analizada.",
+        "Optimizar los títulos y miniaturas de los Shorts para mejorar su tasa de consistencia, la cual se encuentra actualmente baja en un 41.7%.",
+        "Estudiar y replicar los ganchos de retención de los Shorts (que tienen mayor interacción promedio, 5.55%) aplicándolos a los Vlogs para impulsar su engagement."
+      ],
+      "alertas": [
+        "El nicho de Vlogs cuenta con una muestra muy pequeña de solo 3 videos, por lo que se requiere mayor volumen para validar la tendencia a largo plazo.",
+        "Los Vlogs presentan una interacción promedio baja (2.46%), lo que indica que atraen muchas vistas pero generan poca conversación o participación de la audiencia."
+      ]
+    },
+    {
       "id": "run_sample_01",
       "fecha": "2026-12-07 03:50",
       "canal": "https://www.youtube.com/@WorldChucho",
@@ -156,6 +174,338 @@
           "comentarios": 25,
           "nicho_ia": "Vlog",
           "confianza": "Baja"
+        }
+      ]
+    },
+    "Beth Cast": {
+      "ultima_actualizacion": "2026-12-10 06:15",
+      "videos": [
+        {
+          "video_id": "Z-bXCqUIwZo",
+          "titulo": "Yo a este lo conozco",
+          "descripcion": "#shortsvideo #humor #comedia  #videos #amigos #datoscuriosos  #japon #animales #gatos #cafe #neko #viajes #bethcast",
+          "tags": [
+            "mujeres",
+            "datos curiosos",
+            "beth cast",
+            "beth...cast",
+            "shorts",
+            "shorts videos",
+            "humor",
+            "baile",
+            "bailar",
+            "dance"
+          ],
+          "fecha": "2026-12-10",
+          "vistas": 543737,
+          "likes": 28286,
+          "comentarios": 256,
+          "interaccion": 5.25,
+          "url": "https://www.youtube.com/watch?v=Z-bXCqUIwZo",
+          "nicho_ia": "Shorts"
+        },
+        {
+          "video_id": "PbOLFnNoQMI",
+          "titulo": "Fui a un Neko Café en Japón",
+          "descripcion": "#shortsvideo #humor #comedia  #videos #amigos #datoscuriosos  #japon #animales #gatos #cafe #neko",
+          "tags": [
+            "mujeres",
+            "datos curiosos",
+            "beth cast",
+            "beth...cast",
+            "shorts",
+            "shorts videos",
+            "humor",
+            "baile",
+            "bailar",
+            "dance"
+          ],
+          "fecha": "2026-12-09",
+          "vistas": 340183,
+          "likes": 27909,
+          "comentarios": 143,
+          "interaccion": 8.25,
+          "url": "https://www.youtube.com/watch?v=PbOLFnNoQMI",
+          "nicho_ia": "Shorts"
+        },
+        {
+          "video_id": "DS6-d-n1rBc",
+          "titulo": "No puedes pisar la calle en Japón 😬",
+          "descripcion": "#shortsvideo #humor #comedia  #videos #amigos #datoscuriosos  #japon #prohibitions #miedo",
+          "tags": [
+            "mujeres",
+            "datos curiosos",
+            "beth cast",
+            "beth...cast",
+            "shorts",
+            "shorts videos",
+            "humor",
+            "baile",
+            "bailar",
+            "dance"
+          ],
+          "fecha": "2026-12-08",
+          "vistas": 221212,
+          "likes": 13287,
+          "comentarios": 98,
+          "interaccion": 6.05,
+          "url": "https://www.youtube.com/watch?v=DS6-d-n1rBc",
+          "nicho_ia": "Shorts"
+        },
+        {
+          "video_id": "dLhNXPxZauQ",
+          "titulo": "De todo se aprende… #bethcast #christmas #patinaje",
+          "descripcion": "",
+          "tags": [],
+          "fecha": "2026-12-06",
+          "vistas": 77227,
+          "likes": 4718,
+          "comentarios": 54,
+          "interaccion": 6.18,
+          "url": "https://www.youtube.com/watch?v=dLhNXPxZauQ",
+          "nicho_ia": "Shorts"
+        },
+        {
+          "video_id": "m1J1Mtg2_Ls",
+          "titulo": "RENTÉ UNA PISTA DE HIELO | NO DEBÍ HACERLO",
+          "descripcion": "Hola chicos y chicas, ¿cómo están? ☺️\n\nTuve la mejor idea del año, rentar una pista de hielo para mi sola, aún que nunca hubiera tocado una…pero fue un reto personal. ¿Habré sobrevivido a más de 12 horas al frío intenso, a cada reto para ganarme un techo y comida caliente? Lo averiguarás pronto….\n\n#",
+          "tags": [
+            "Beth cast",
+            "belcast",
+            "betcats",
+            "bethcast",
+            "pista de hielo",
+            "reto extremo",
+            "pista de hielo para mi sola",
+            "12 horas en una pista de hielo",
+            "renté una pista de hielo",
+            "patinaje sobre hielo"
+          ],
+          "fecha": "2026-12-05",
+          "vistas": 1304919,
+          "likes": 32962,
+          "comentarios": 639,
+          "interaccion": 2.57,
+          "url": "https://www.youtube.com/watch?v=m1J1Mtg2_Ls",
+          "nicho_ia": "Vlogs"
+        },
+        {
+          "video_id": "_1KNqiA8wQU",
+          "titulo": "Cuando tienes que aclarar que son hermanos",
+          "descripcion": "#shortsvideo #humor #comedia #videos #confianza #convivencia   #real  #hermanos #hermano",
+          "tags": [
+            "mujeres",
+            "datos curiosos",
+            "beth cast",
+            "beth...cast",
+            "shorts",
+            "shorts videos",
+            "humor",
+            "convivir",
+            "confianza",
+            "broma"
+          ],
+          "fecha": "2026-12-02",
+          "vistas": 2954789,
+          "likes": 86682,
+          "comentarios": 263,
+          "interaccion": 2.94,
+          "url": "https://www.youtube.com/watch?v=_1KNqiA8wQU",
+          "nicho_ia": "Shorts"
+        },
+        {
+          "video_id": "Pp3vgsyV4tA",
+          "titulo": "\"No me gustan los gatos\"",
+          "descripcion": "#shortsvideo #humor #comedia  #videos #amigos #datoscuriosos  #gatos #gato #animales",
+          "tags": [
+            "mujeres",
+            "datos curiosos",
+            "beth cast",
+            "beth...cast",
+            "shorts",
+            "shorts videos",
+            "humor",
+            "baile",
+            "bailar",
+            "dance"
+          ],
+          "fecha": "2026-12-01",
+          "vistas": 2858885,
+          "likes": 133094,
+          "comentarios": 1440,
+          "interaccion": 4.71,
+          "url": "https://www.youtube.com/watch?v=Pp3vgsyV4tA",
+          "nicho_ia": "Shorts"
+        },
+        {
+          "video_id": "8VIPcClaOtw",
+          "titulo": "UN DÍA SIENDO PANADERA | SALE MAL",
+          "descripcion": "Hola chicos y chicas, ¿como están? ☺️\n\nTrabajar en una panadería no es tan sencillo como se ve, estuve una jornada completa haciendo distintos panes, cada error que cometía salía de mi sueldo, ¿logré ganar algo? O ¿perdí todo? \n\n#bethcast",
+          "tags": [
+            "#bethcast",
+            "betkas",
+            "Bethcats",
+            "comedia",
+            "humor",
+            "pan",
+            "videos de risa",
+            "un día siendo panadera",
+            "un dia siendo panadera",
+            "panadera por un día"
+          ],
+          "fecha": "2026-11-29",
+          "vistas": 1507650,
+          "likes": 35514,
+          "comentarios": 782,
+          "interaccion": 2.41,
+          "url": "https://www.youtube.com/watch?v=8VIPcClaOtw",
+          "nicho_ia": "Vlogs"
+        },
+        {
+          "video_id": "4Rdvmyuns0g",
+          "titulo": "A veces solo tienes que sentirte un hada",
+          "descripcion": "#shortsvideo #humor #comedia #curiosisimo #videos #bailar #baile #trending #musica #oufits #hada",
+          "tags": [
+            "mujeres",
+            "datos curiosos",
+            "beth cast",
+            "beth...cast",
+            "shorts",
+            "shorts videos",
+            "humor",
+            "baile",
+            "bailar",
+            "trend"
+          ],
+          "fecha": "2026-11-26",
+          "vistas": 236540,
+          "likes": 20130,
+          "comentarios": 260,
+          "interaccion": 8.62,
+          "url": "https://www.youtube.com/watch?v=4Rdvmyuns0g",
+          "nicho_ia": "Shorts"
+        },
+        {
+          "video_id": "FKb_mNZRxO4",
+          "titulo": "El primo de Pumba",
+          "descripcion": "#shortsvideo #humor #comedia #videos #confianza #convivencia   #animales #susto #jabalí  #curiosidades #datoscuriosos",
+          "tags": [
+            "mujeres",
+            "datos curiosos",
+            "beth cast",
+            "beth...cast",
+            "shorts",
+            "shorts videos",
+            "humor",
+            "convivir",
+            "confianza",
+            "broma"
+          ],
+          "fecha": "2026-11-25",
+          "vistas": 652587,
+          "likes": 30457,
+          "comentarios": 189,
+          "interaccion": 4.7,
+          "url": "https://www.youtube.com/watch?v=FKb_mNZRxO4",
+          "nicho_ia": "Shorts"
+        },
+        {
+          "video_id": "BYxaAdBOBug",
+          "titulo": "No vieron esa parte #bethcast #elmariana #shortsvideo #humor",
+          "descripcion": "",
+          "tags": [],
+          "fecha": "2026-11-24",
+          "vistas": 7344417,
+          "likes": 273079,
+          "comentarios": 1394,
+          "interaccion": 3.74,
+          "url": "https://www.youtube.com/watch?v=BYxaAdBOBug",
+          "nicho_ia": "Shorts"
+        },
+        {
+          "video_id": "0VX8STeNdus",
+          "titulo": "Te quiero mucho amigo chistoso",
+          "descripcion": "#shortsvideo #humor #comedia #videos #confianza #convivencia  #pareja #amigos #amigo #chistoso",
+          "tags": [
+            "mujeres",
+            "datos curiosos",
+            "beth cast",
+            "beth...cast",
+            "shorts",
+            "shorts videos",
+            "humor",
+            "convivir",
+            "confianza",
+            "broma"
+          ],
+          "fecha": "2026-11-24",
+          "vistas": 1333609,
+          "likes": 96778,
+          "comentarios": 1462,
+          "interaccion": 7.37,
+          "url": "https://www.youtube.com/watch?v=0VX8STeNdus",
+          "nicho_ia": "Shorts"
+        },
+        {
+          "video_id": "g0y02aM42bw",
+          "titulo": "¿Pero adivina quién ganó? #bethcast #elmariana #shortsvideo #humor",
+          "descripcion": "",
+          "tags": [],
+          "fecha": "2026-11-21",
+          "vistas": 302356,
+          "likes": 12798,
+          "comentarios": 111,
+          "interaccion": 4.27,
+          "url": "https://www.youtube.com/watch?v=g0y02aM42bw",
+          "nicho_ia": "Shorts"
+        },
+        {
+          "video_id": "1i-uG770Yms",
+          "titulo": "EL PRIMERO EN LLEGAR A LA CIMA GANA CON @ElMariana",
+          "descripcion": "Hola ¡chicos y chicas, ¿cómo están?☺️\nSubí el Cerro de la Silla contra @ElMariana  y el primero en llegar a la cima gana! 🏔️ Empezamos a las 4 de la mañana y la meta era el antiguo Teleférico de Monterrey… pero no se imaginan todo lo que pasó en el camino.\nOsvaldo y yo nos retamos a ver quién llegab",
+          "tags": [
+            "beth cast",
+            "bethcast",
+            "bet cast",
+            "beth kast",
+            "beth cas",
+            "beth caste",
+            "el mariana",
+            "osvaldo el mariana",
+            "beth cast el mariana",
+            "cerro de la silla"
+          ],
+          "fecha": "2026-11-21",
+          "vistas": 5576125,
+          "likes": 131482,
+          "comentarios": 2546,
+          "interaccion": 2.4,
+          "url": "https://www.youtube.com/watch?v=1i-uG770Yms",
+          "nicho_ia": "Vlogs"
+        },
+        {
+          "video_id": "hTtzTMSKxmA",
+          "titulo": "Morticia y Homero tenian un borrador @ElMariana",
+          "descripcion": "#shortsvideo #humor #comedia #curiosisimo #videos #bailar #baile #trending #musica #halloween  #oufits #morticiaaddams #perturbador",
+          "tags": [
+            "mujeres",
+            "datos curiosos",
+            "beth cast",
+            "beth...cast",
+            "shorts",
+            "shorts videos",
+            "humor",
+            "baile",
+            "bailar",
+            "trend"
+          ],
+          "fecha": "2026-11-19",
+          "vistas": 1513560,
+          "likes": 67107,
+          "comentarios": 833,
+          "interaccion": 4.49,
+          "url": "https://www.youtube.com/watch?v=hTtzTMSKxmA",
+          "nicho_ia": "Shorts"
         }
       ]
     }

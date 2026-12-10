@@ -33,7 +33,7 @@ def _construir_resumen_nichos(videos: list[dict], mediana_canal: float) -> pd.Da
 
 
 def render_analisis_nichos() -> None:
-    st.markdown("### 📊 Análisis de nichos")
+    st.markdown("### Análisis de nichos")
     actual = st.session_state.get("current_analysis")
     if not actual:
         st.info("Aún no hay un análisis activo. Ve a **Inicio** y haz clic en **Iniciar análisis**.")
@@ -88,5 +88,5 @@ def render_analisis_nichos() -> None:
     )
     st.plotly_chart(fig, use_container_width=True)
 
-    with st.expander("🔍 Ver métricas detalladas por nicho"):
+    with st.expander(" Ver métricas detalladas por nicho"):
         st.dataframe(resumen, use_container_width=True, hide_index=True)

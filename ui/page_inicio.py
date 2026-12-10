@@ -1,7 +1,7 @@
 import re
 import streamlit as st
 from agents.orchestrator import ejecutar_analisis_completo
-from data.storage import guardar_analisis, load_store
+from data.storage import guardar_analisis, load_store, reconstruir_analisis_desde_historial
 from ui.components import render_kpi_row
 from ui.assets_loader import img_tag
 
@@ -21,6 +21,46 @@ def _es_canal_valido(texto: str) -> bool:
 
 
 def render_inicio() -> None:
+    # Estilos para integrar las tarjetas del historial con el botón verde intenso dentro de la misma caja
+    st.markdown(
+        """
+        <style>
+        div[class*="st-key-hist_card_"] {
+            background: rgba(13, 35, 24, 0.88) !important;
+            border: 1px solid rgba(34, 197, 94, 0.25) !important;
+            border-radius: 16px !important;
+            padding: 14px 18px !important;
+            margin-bottom: 10px !important;
+        }
+        div[class*="st-key-hist_card_active_"] {
+            border: 1.5px solid #22C55E !important;
+            box-shadow: 0 0 14px rgba(34, 197, 94, 0.16) !important;
+        }
+        div[class*="st-key-hist_card_"] button[kind="primary"] {
+            background: linear-gradient(135deg, #16A34A 0%, #15803D 100%) !important;
+            border: 1px solid #22C55E !important;
+            color: #FFFFFF !important;
+            font-weight: 700 !important;
+            border-radius: 12px !important;
+            box-shadow: 0 4px 12px rgba(22, 163, 74, 0.35) !important;
+            transition: all 0.2s ease !important;
+        }
+        div[class*="st-key-hist_card_"] button[kind="primary"]:hover {
+            background: linear-gradient(135deg, #22C55E 0%, #16A34A 100%) !important;
+            box-shadow: 0 6px 16px rgba(34, 197, 94, 0.48) !important;
+        }
+        div[class*="st-key-hist_card_"] button:disabled {
+            background: rgba(22, 163, 74, 0.20) !important;
+            border: 1px solid rgba(34, 197, 94, 0.55) !important;
+            color: #4ADE80 !important;
+            font-weight: 700 !important;
+            opacity: 1 !important;
+        }
+        </style>
+        """,
+        unsafe_allow_html=True,
+    )
+
     hero_html = img_tag(
         "hero_banner.png",
         style="width:100%;height:auto;display:block;border-radius:18px;margin-bottom:18px;",
@@ -95,9 +135,13 @@ def render_inicio() -> None:
                                     "id": resultado["id"],
                                     "fecha": resultado["fecha"],
                                     "canal": resultado["canal"],
+                                    "handle": resultado.get("handle", ""),
+                                    "suscriptores": resultado.get("suscriptores", 0),
                                     "muestra": resultado["muestra"],
                                     "mediana_vistas": resultado["mediana_vistas"],
+                                    "interaccion_promedio": resultado["interaccion_promedio"],
                                     "nicho_ganador": resultado["nicho_ganador"],
+                                    "resumen_nichos": resultado["resumen_nichos"],
                                     "diagnostico": resultado["diagnostico"],
                                     "recomendaciones": resultado["recomendaciones"],
                                     "alertas": resultado["alertas"],
@@ -169,13 +213,41 @@ def render_inicio() -> None:
     if not historial:
         st.info("Aún no hay análisis guardados en JSON. Ejecuta uno arriba para comenzar.")
     else:
-        for item in historial[:3]:
-            st.markdown(
-                f"""
-                <div class="wn-card-dark" style="margin-bottom:10px;">
-                    <b>{item.get("canal")}</b> · <span style="color:#86A896;">{item.get("fecha")}</span><br>
-                    Muestra: <b>{item.get("muestra")}</b> videos · Nicho líder: <b style="color:#22C55E;">{item.get("nicho_ganador")}</b> · Mediana: <b>{item.get("mediana_vistas", 0):,}</b>
-                </div>
-                """,
-                unsafe_allow_html=True,
+        id_activo = actual.get("id") if actual else None
+        for idx, item in enumerate(historial[:3]):
+            es_activo = bool(id_activo and item.get("id") == id_activo)
+            etiqueta_activa = (
+                ' · <span style="color:#22C55E;font-weight:600;">● Cargado actualmente</span>'
+                if es_activo
+                else ""
             )
+            card_key = f"hist_card_active_{idx}" if es_activo else f"hist_card_{idx}"
+
+            with st.container(border=True, key=card_key):
+                col_info, col_btn = st.columns([4.2, 1.3], vertical_alignment="center")
+                with col_info:
+                    st.markdown(
+                        f"""
+                        <div style="line-height:1.55;">
+                            <b style="color:#F0FDF4;">{item.get("canal")}</b> · <span style="color:#86A896;">{item.get("fecha")}</span>{etiqueta_activa}<br>
+                            <span style="color:#D1FAE5;">Muestra: <b>{item.get("muestra")}</b> videos · Nicho líder: <b style="color:#22C55E;">{item.get("nicho_ganador")}</b> · Mediana: <b>{item.get("mediana_vistas", 0):,}</b></span>
+                        </div>
+                        """,
+                        unsafe_allow_html=True,
+                    )
+                with col_btn:
+                    btn_label = "✓ Activo" if es_activo else "Cargar datos →"
+                    if st.button(
+                        btn_label,
+                        key=f"cargar_hist_{idx}_{item.get('id', idx)}",
+                        type="primary",
+                        use_container_width=True,
+                        disabled=es_activo,
+                    ):
+                        analisis_restaurado = reconstruir_analisis_desde_historial(item, store)
+                        st.session_state.current_analysis = analisis_restaurado
+                        if analisis_restaurado.get("handle"):
+                            st.session_state.channel_url = analisis_restaurado["handle"]
+                        if analisis_restaurado.get("muestra"):
+                            st.session_state.sample_size = int(analisis_restaurado["muestra"])
+                        st.rerun()

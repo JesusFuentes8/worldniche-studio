@@ -15,7 +15,7 @@ NICHOS_DISPONIBLES = [
 
 
 def render_videos_clasificacion() -> None:
-    st.markdown("### 🎬 Videos y clasificación")
+    st.markdown("###  Videos y clasificación")
     actual = st.session_state.get("current_analysis")
     if not actual:
         st.info("Aún no hay un análisis activo. Ve a **Inicio** y haz clic en **Iniciar análisis**.")

@@ -49,12 +49,12 @@ def _generar_excel_bytes(actual: dict) -> bytes:
 
 
 def render_reportes() -> None:
-    st.markdown("### 📑 Reportes")
+    st.markdown("### Reportes")
     actual = st.session_state.get("current_analysis")
 
     if actual:
         st.markdown('<div class="wn-card-dark">', unsafe_allow_html=True)
-        st.markdown("#### 🧠 Diagnóstico del agente estratega")
+        st.markdown("####  Diagnóstico del agente estratega")
         st.write(actual.get("diagnostico", "Sin diagnóstico disponible."))
         st.markdown("</div>", unsafe_allow_html=True)
 
@@ -68,7 +68,7 @@ def render_reportes() -> None:
 
         excel_bytes = _generar_excel_bytes(actual)
         st.download_button(
-            label="📥 Descargar reporte_nichos.xlsx",
+            label=" Descargar reporte_nichos.xlsx",
             data=excel_bytes,
             file_name="reporte_nichos.xlsx",
             mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
@@ -81,7 +81,7 @@ def render_reportes() -> None:
     else:
         st.info("Ejecuta un análisis desde **Inicio** para generar y descargar un reporte actual.")
 
-    st.markdown("### 📚 Historial de reportes anteriores")
+    st.markdown("###  Historial de reportes anteriores")
     store = load_store()
     historial = store.get("historial_analisis", [])
     if not historial:
